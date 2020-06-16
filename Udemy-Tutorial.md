@@ -11,3 +11,6 @@
 
 ### 84. Using `FlatList` instead of `ScrollView`
 * **REVIEW NEEDED*****
+
+### 85. Section Summary
+![Core Component & Styling Summary](https://i.imgur.com/UwOc1bV.png)
