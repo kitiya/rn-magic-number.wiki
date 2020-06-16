@@ -54,3 +54,15 @@ return <View>{ // small content }</View>
 // Set top margin to 3% of the device's height
 marginTop: Dimensions.get("window").height * 0.03
 ```
+
+### 93. Problems with Default Device Orientations
+Changing the "**orientation**" config in the `app.json` file
+* `"portrait"`: portrait view only
+* `"default"`: allows both portrait and landscape views.
+
+```json
+"expo": {
+  "orientation": "portrait",
+  "orientation": "default",
+}
+```
