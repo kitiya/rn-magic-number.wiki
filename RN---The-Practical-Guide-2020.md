@@ -35,13 +35,13 @@ const windowHeight = Dimensions.get('window').height;
 
 ### 91. Using Dimensions in `if` checks
 ```js
-// approach#1: inside styles
+// approach #1: inside styles
 width: Dimensions.get("window").width > 500 ? "60%" : "80%",
 
-// approach#2: inside a JSX component
+// approach #2: inside a JSX component
 <Card style={Dimensions.get('window').height > 600 ? styles.container : styles.containerSmall} />
 
-// approach#3: inside JS code
+// approach #3: inside JS code
 if (Dimensions.get('window').height > 600) {
   return <View>{ // content }</View>
 }
