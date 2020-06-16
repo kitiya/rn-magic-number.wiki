@@ -1,9 +1,9 @@
 # Table of Content
-1. [Getting Started](https://github.com/kitiya/rn-magic-number/wiki/Udemy-Tutorial#section-1-getting-started)
-1. [Diving into the Basics](https://github.com/kitiya/rn-magic-number/wiki/Udemy-Tutorial#section-2-diving-into-the-basics)
-1. [Debugging React Native Apps](https://github.com/kitiya/rn-magic-number/wiki/Udemy-Tutorial#section-3-debugging-react-native-apps)
-1. [Components, Styling, Layouts - Building a guess a number app](https://github.com/kitiya/rn-magic-number/wiki/Udemy-Tutorial#section-4-components-styling-layouts---building-a-guess-a-number-app)
-1. [Responsive & Adaptive User Interface and Apps]()
+* [Section 1](https://github.com/kitiya/rn-magic-number/wiki/Udemy-Tutorial#section-1-getting-started): Getting Started
+* [Section 2](https://github.com/kitiya/rn-magic-number/wiki/Udemy-Tutorial#section-2-diving-into-the-basics): Diving into the Basics
+* [Section 3](https://github.com/kitiya/rn-magic-number/wiki/Udemy-Tutorial#section-3-debugging-react-native-apps): Debugging React Native Apps
+* [Section 4](https://github.com/kitiya/rn-magic-number/wiki/Udemy-Tutorial#section-4-components-styling-layouts---building-a-guess-a-number-app): Components, Styling, Layouts - Building a guess a number app
+* [Section 5](https://github.com/kitiya/rn-magic-number/wiki/Udemy-Tutorial#section-5-responsive--adaptive-user-interface-and-apps): Responsive & Adaptive User Interface and Apps
 
 ## Section 1: Getting Started
 
