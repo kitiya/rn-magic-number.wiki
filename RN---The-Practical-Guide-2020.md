@@ -23,3 +23,12 @@
 ![Core Component & Styling Summary](https://i.imgur.com/UwOc1bV.png)
 
 # Section 5: Responsive & Adaptive User Interface and Apps
+### 90. Introducing the Dimensions API
+You can get the application window's width and height using the following code:
+
+```js
+import { Dimensions } from 'react-native';
+
+const windowWidth = Dimensions.get('window').width;
+const windowHeight = Dimensions.get('window').height;
+```
