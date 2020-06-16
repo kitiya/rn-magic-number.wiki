@@ -8,8 +8,14 @@
 
 # EXPO 
 * [AppLoading](https://docs.expo.io/versions/latest/sdk/app-loading/)
+* [User Interface Component Libraries](https://docs.expo.io/guides/userinterface/)
 
 # STYLES
+## UI Libraries
+* [User Interface Component Libraries](https://docs.expo.io/guides/userinterface/)
+* [GitHub: `react-native-elements`](https://github.com/react-native-training/react-native-elements)
+* [GitHub: `NativeBase`](https://github.com/GeekyAnts/NativeBase)
+
 ## Font
 * [Medium: Ultimate guide to use custom fonts in react native](https://medium.com/@mehrankhandev/ultimate-guide-to-use-custom-fonts-in-react-native-77fcdf859cf4)
 
