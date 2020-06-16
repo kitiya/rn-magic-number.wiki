@@ -46,5 +46,11 @@ if (Dimensions.get('window').height > 600) {
   return <View>{ // content }</View>
 }
 return <View>{ // small content }</View>
+```
 
+### 92. Calculating Sizes Dynamically
+
+```js
+// Set top margin to 3% of the device's height
+marginTop: Dimensions.get("window").height * 0.03
 ```
