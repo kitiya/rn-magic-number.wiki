@@ -6,6 +6,14 @@
 * [Section 5](https://github.com/kitiya/rn-magic-number/wiki/Udemy-Tutorial#section-5-responsive--adaptive-user-interface-and-apps): Responsive & Adaptive User Interface and Apps
 
 # Section 1: Getting Started
+### 7. Creating Our First React Native App
+
+To create a React Native app, run the `expo init` command, and select a blank template:
+```
+$ expo init rn-first-app
+$ cd rn-first-app
+$ npm start
+```
 
 # Section 2: Diving into the Basics
 
