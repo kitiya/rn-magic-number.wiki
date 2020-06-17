@@ -143,5 +143,21 @@ ScreenOrientation.lockAsync(ScreenOrientation.OrientationLock.PORTRAIT);
 async function changeScreenOrientation() {
   await ScreenOrientation.lockAsync(ScreenOrientation.OrientationLock.LANDSCAPE_LEFT);
 }
+```
 
+### 100. Introducing the [Platform API](https://docs.expo.io/versions/latest/react-native/platform-specific-code/)
+React Native provides two ways to organize your code and separate it by platform:
+1. Using the Platform module.
+1. Using platform-specific file extensions.
+
+#### Platform Module
+React Native provides a module that detects the platform in which the app is running. You can use the detection logic to implement platform-specific code. Use this option when only small parts of a component are platform-specific.
+
+```js
+import { Platform, StyleSheet } from 'react-native';
+
+const styles = StyleSheet.create({
+  height: Platform.OS === 'ios' ? 200 : 100,
+  backgroundColor: Platform.OS === 'android' ? 'red' : 'blue',
+});
 ```
