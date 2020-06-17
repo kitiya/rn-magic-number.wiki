@@ -66,3 +66,23 @@ Changing the "**orientation**" config in the `app.json` file
   "orientation": "default",
 }
 ```
+
+### 94. Controlling Orientation & Using the KeyboardAvoidingView
+[`KeyboardAvoidingView`](https://docs.expo.io/versions/latest/react-native/keyboardavoidingview/) is a component to solve the common problem of views that need to move out of the way of the virtual keyboard. It can automatically adjust either its height, position, or bottom padding based on the position of the keyboard.
+
+Example usage:
+```js
+import { KeyboardAvoidingView } from 'react-native';
+
+// iOS works well with behavior='position'
+<KeyboardAvoidingView behavior="position" keyboardVerticalOffset={0}>
+  //... your UI ...
+</KeyboardAvoidingView>
+
+// Android works well with behavior='padding'
+<KeyboardAvoidingView style={styles.container} behavior="padding" enabled>
+  //... your UI ...
+</KeyboardAvoidingView>
+
+
+```
