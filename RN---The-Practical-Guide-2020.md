@@ -228,3 +228,20 @@ import { TouchableOpacity, TouchableNativeFeedback, } from "react-native";
     </View>
   </ButtonComponent>
 ```
+
+### 102. Using Platform-specific Code Files
+When your [platform-specific](https://docs.expo.io/versions/latest/react-native/platform-specific-code/#platform-specific-extensions) code is more complex, you should consider splitting the code out into separate files. React Native will detect when a file has a .ios. or .android. extension and load the relevant platform file when required from other components.
+
+For example, say you have the following files in your project:
+
+```
+BigButton.ios.js
+BigButton.android.js
+```
+
+You can then require the component as follows:
+
+``` js
+import BigButton from './BigButton';
+```
+React Native will automatically pick up the right file based on the running platform.
