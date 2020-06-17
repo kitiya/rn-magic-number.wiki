@@ -83,6 +83,20 @@ import { KeyboardAvoidingView } from 'react-native';
 <KeyboardAvoidingView style={styles.container} behavior="padding" enabled>
   //... your UI ...
 </KeyboardAvoidingView>
-
-
 ```
+
+### 95. Listening to Orientation Changes
+When using `Dimensions.get("window").width` in the `StyleSheet` below, the device's dimensions are calculated only when the app starts and doesn't adjust when our screen size changes i.e. from portrait to landscape view.
+
+```js
+const styles = StyleSheet.create({
+  button: {
+    // this code only runs once in our app lifecycle
+    width: Dimensions.get("window").width / 4,
+  },
+  
+});
+```
+
+To keep track of device orientation dynamically, we need to use `useState` and `useEffect` in our javascript code.
+
