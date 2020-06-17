@@ -145,7 +145,7 @@ async function changeScreenOrientation() {
 }
 ```
 
-### 100. Introducing the [Platform API](https://docs.expo.io/versions/latest/react-native/platform-specific-code/)
+### 100. Introducing the [Platform API](https://reactnative.dev/docs/platform-specific-code)
 React Native provides two ways to organize your code and separate it by platform:
 1. Using the Platform module.
 1. Using platform-specific file extensions.
