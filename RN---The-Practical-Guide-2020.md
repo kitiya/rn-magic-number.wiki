@@ -153,6 +153,8 @@ React Native provides two ways to organize your code and separate it by platform
 #### Platform Module
 React Native provides a module that detects the platform in which the app is running. You can use the detection logic to implement platform-specific code. Use this option when only small parts of a component are platform-specific.
 
+`Platform.OS` will be `ios` when running on iOS and `android` when running on Android.
+
 ```js
 import { Platform, StyleSheet } from 'react-native';
 
@@ -160,4 +162,69 @@ const styles = StyleSheet.create({
   height: Platform.OS === 'ios' ? 200 : 100,
   backgroundColor: Platform.OS === 'android' ? 'red' : 'blue',
 });
+```
+
+### 101. Working with Platform.select() and Platform in "if" Checks
+There is also a `Platform.select` method available, that given an object containing `Platform.OS` as keys, returns the value for the platform you are currently running on.
+
+The code below will result in a container having `flex: 1` on both platforms, a red background color on iOS, and a blue background color on Android.
+
+``` js
+import { Platform, StyleSheet } from 'react-native';
+
+const styles = StyleSheet.create({
+  container: {
+    flex: 1,
+    ...Platform.select({
+      ios: {
+        backgroundColor: 'red',
+      },
+      android: {
+        backgroundColor: 'blue',
+      },
+    }),
+  },
+});
+```
+
+#### Detecting the Android version
+On Android, the `Platform` module can also be used to detect the version of the Android Platform in which the app is running:
+
+```js
+import { Platform } from 'react-native';
+
+if (Platform.Version === 25) {
+  console.log('Running on Nougat!');
+}
+```
+
+#### Detecting the iOS version
+On iOS, the `Version` is a result of `-[UIDevice systemVersion]`, which is a string with the current version of the operating system. An example of the system version is "10.3". For example, to detect the major version number on iOS:
+
+```js
+import { Platform } from 'react-native';
+
+const majorVersionIOS = parseInt(Platform.Version, 10);
+if (majorVersionIOS <= 9) {
+  console.log('Work around a change in behavior');
+}
+```
+
+#### Code Example
+``` js
+import { TouchableOpacity, TouchableNativeFeedback, } from "react-native";
+
+  // Has opacity effect for iOS
+  let ButtonComponent = TouchableOpacity;
+
+  if (Platform.OS === "android" && Platform.Version >= 21) {
+    // Has ripple effect for Android version 21 and above
+    ButtonComponent = TouchableNativeFeedback;
+  }
+
+  <ButtonComponent activeOpacity={0.8} onPress={props.onPress}>
+    <View style={styles.button}>
+      <Text style={styles.buttonText}>{props.children}</Text>
+    </View>
+  </ButtonComponent>
 ```
