@@ -100,3 +100,26 @@ const styles = StyleSheet.create({
 
 To keep track of device orientation dynamically, we need to use `useState` and `useEffect` in our javascript code.
 
+```js
+  const [buttonWidth, setButtonWidth] = useState(
+    Dimensions.get("window").width / 4
+  );
+
+  // executed everytime the screen's orientation changes
+  useEffect(() => {
+    const updateLayout = () => {
+      setButtonWidth(Dimensions.get("window").width / 4);
+    };
+
+    Dimensions.addEventListener("change", updateLayout);
+
+    return () => {
+      Dimensions.removeEventListener("change", updateLayout);
+    };
+  });
+
+  <View style={ width: buttonWidth }>
+    // <Button />
+  </View>
+
+```
