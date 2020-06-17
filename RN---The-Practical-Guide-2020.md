@@ -245,3 +245,26 @@ You can then require the component as follows:
 import BigButton from './BigButton';
 ```
 React Native will automatically pick up the right file based on the running platform.
+
+### 103. Using the `SafeAreaView`
+The purpose of [`SafeAreaView`](https://reactnative.dev/docs/safeareaview) is to render content within the safe area boundaries of a device. It is currently only applicable to iOS devices with iOS version 11 or later.
+
+``` js
+import React from 'react';
+import { StyleSheet, Text, SafeAreaView } from 'react-native';
+
+export default function App() {
+  return (
+    <SafeAreaView style={styles.container}>
+      <Text>Page content</Text>
+    </SafeAreaView>
+  );
+}
+
+const styles = StyleSheet.create({
+  container: {
+    flex: 1,
+  },
+});
+
+```
