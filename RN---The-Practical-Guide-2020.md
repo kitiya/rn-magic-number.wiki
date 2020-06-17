@@ -123,3 +123,25 @@ To keep track of device orientation dynamically, we need to use `useState` and `
   </View>
 
 ```
+
+### 99. Expo's `ScreenOrientation` API
+[`ScreenOrientation`](https://docs.expo.io/versions/latest/sdk/screen-orientation/) from `expo` allows changing supported screen orientations at runtime, and subscribing to orientation changes. This will take priority over the `orientation` key in `app.json`.
+
+#### Installation
+```
+expo install expo-screen-orientation
+```
+
+#### Example
+```js
+import * as ScreenOrientation from "expo-screen-orientation";
+
+// example #1: from the magic number project
+ScreenOrientation.lockAsync(ScreenOrientation.OrientationLock.PORTRAIT);
+
+// example #2: from the documentation
+async function changeScreenOrientation() {
+  await ScreenOrientation.lockAsync(ScreenOrientation.OrientationLock.LANDSCAPE_LEFT);
+}
+
+```
